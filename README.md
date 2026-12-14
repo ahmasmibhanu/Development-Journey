@@ -33,6 +33,7 @@ The projects range from simple beginner exercises to more advanced experiments a
 | 04. Blog API | REST API for a blog | Python, FastAPI | 📌 Planned |
 | 05. Others | Miscellaneous | Multifarious | 📌 Planned |
 | 06. About to Start | Stay Tuned! | Coming Soon |
+| ----- | <<<<< | >>>>> | ----- |
 
 ---
 
